@@ -11,9 +11,9 @@ Backend and infrastructure engineer. Former Principal Engineer at LimeChat (YC W
 
 **[hamilton_db](https://github.com/beshubh/hamilton_db)**: a relational database in Rust. MVCC, B+ tree indexes, a write-ahead log with crash recovery, and the Postgres wire protocol, so `psql` can connect to it.
 
-**[split](https://split.funlabs.systems)**: settle up with friends after a trip, a dinner out or a shared flat. Everyone logs what they paid, and split clears the tab in the fewest payments, down to the exact paisa. It is local-first: it works with no signal and syncs when you're back online, and the whole thing runs on Cloudflare's free plan.
+**[split](https://github.com/beshubh/split)** ([live](https://split.funlabs.systems)): a local-first expense splitter for trips and dinners with friends. Exact multi-currency splits, minimal-transfer settlements, offline IndexedDB sync on Cloudflare D1, and an authenticated MCP server.
 
-Both live on [funlabs.systems](https://funlabs.systems), where I publish my systems research.
+Both live on [funlabs.systems](https://funlabs.systems), where I publish systems research and small tools I build.
 
 ## LimeChat (YC W21), 2021 to 2026
 
